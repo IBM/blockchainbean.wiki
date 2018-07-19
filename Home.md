@@ -12,7 +12,7 @@ Blockchain
 
 # Introduction
 
-We will create a webapp that asks for the link of the product you want and takes the reviews it finds and store them in a database. The app will then upload the reviews to Watson Discovery for you.
+We will create a blockchain API that will be called to add cups of coffee to the blockchain. The API is called from a barcode scanner, which reads the cupId from the barcode, and writes that cup with the associated metadata on the blockchain. The customer will the be able to enter in their personal cupId, query the blockchain, and retrieve personalized data about the cup of coffee they received. 
 
 # Author
 
@@ -30,27 +30,38 @@ https://github.com/IBM/blockchainbean
 
 # Overview
 
+In this Code Pattern, we will create a blockchain app that increases visibility and efficiency in the supply chain of a coffee retailer. The private keys and credentials of the blockchain application will be stored on a Cloudant database. We will use different transactions to show different possible actions for the different participants in the supply chain. This sample application will record all transactions on the IBM Blockchain Starter Kit, and enable a coffee retailer to ensure the customer that their coffee is organic and fair-trade. The Code Pattern can be useful to developers that are looking into learning more about creating applications that mimic a food trust supply chain with Hyperledger Composer.
 
+When the reader has completed this Code Pattern, they will understand how to:
+
+* Interact with IBM Blockchain Starter Kit
+* Build a blockchain back-end using Hyperledger Composer
+* Create and use Cloudant NoSQL Database
+* Deploy a Cloud Foundry application that writes to the ledger
 
 # Flow
 
 
-1.
 
+1. The user deploys the app in IBM Cloud. The user submits transactions.
+2. The transaction is subbmitted to the ordering service.
+3. When the transaction conforms to the business logic, the data is written to the ledger.
+4. The another block is added to our chain on the IBM Blockchain Starter Kit for the specific channel.
 # Included components
 
-* [Watson Discovery](https://www.ibm.com/watson/services/discovery/):  A cognitive search and content analytics engine for applications to identify patterns, trends, and actionable insights.
+* [IBM Blockchain Platform](https://www.ibm.com/watson/services/discovery/):  A cognitive search and content analytics engine for applications to identify patterns, trends, and actionable insights.
 
 
 # Featured technologies
-
+* [Blockchain](https://www.ibm.com/blockchain): Blockchain is a shared, immutable ledger for recording the history of transactions.
 * [Databases](https://en.wikipedia.org/wiki/IBM_Information_Management_System#.22Full_Function.22_databases): Repository for storing and managing collections of data.
 * [Cloud](https://www.ibm.com/developerworks/learn/cloud/): Accessing computer and information technology resources through the Internet.
 
 # Blog
 
 https://medium.com/@horeaporutiu/the-blockchain-bean-tracking-coffee-across-the-supply-chain-with-blockchain-46e0ac057b3b
+
 # Links
 
-* [Watson Node SDK](https://github.com/watson-developer-cloud/node-sdk)
-* [Watson Discovery Demo](https://discovery-news-demo.ng.bluemix.net/)
+* [IBM Blockchain](https://www.ibm.com/blockchain) - The homepage to learn about blockchain technology.
+* [Blockchain Code Patterns](https://developer.ibm.com/code/technologies/blockchain/) - Other code patterns featuring blockchain technologies.

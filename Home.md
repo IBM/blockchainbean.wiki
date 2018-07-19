@@ -49,7 +49,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 4. Another block is added to our chain on the IBM Blockchain Starter Kit for the specific channel.
 # Included components
 
-* [IBM Blockchain Platform](https://www.ibm.com/blockchain/platform/):  A cognitive search and content analytics engine for applications to identify patterns, trends, and actionable insights.
+* [IBM Blockchain Platform](https://www.ibm.com/blockchain/platform/): The IBM Blockchain Platform is a flexible software-as-a-service offering delivered through the IBM Cloud, providing the performance and security for even the most demanding use cases found across regulated industries.
 
 
 # Featured technologies

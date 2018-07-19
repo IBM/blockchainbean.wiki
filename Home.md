@@ -12,7 +12,7 @@ Blockchain
 
 # Introduction
 
-We will create a blockchain API that will be called to add cups of coffee to the blockchain. The API is called from a barcode scanner, which reads the cupId from the barcode, and writes that cup with the associated metadata on the blockchain. The customer will the be able to enter in their personal cupId, query the blockchain, and retrieve personalized data about the cup of coffee they received. 
+We have created a blockchain API is supports tracking coffee from farm to cup. In a real life example, this API can be invoked on significant events, such as when a customer is served a cup of coffee.  That cup of coffee and associated metadata could then be written to the blockchain, enabling a customer to query the blockchain to retrieve personalized data about their cup of coffee. 
 
 # Author
 

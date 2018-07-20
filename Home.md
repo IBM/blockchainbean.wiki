@@ -16,7 +16,7 @@ We have created a blockchain API is supports tracking coffee from farm to cup. I
 
 # Author
 
-Horea Porutiu and Spencer Krum
+Horea Porutiu, Spencer Krum, Michael Flores
 
 # Code
 
